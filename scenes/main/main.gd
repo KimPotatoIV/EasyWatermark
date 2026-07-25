@@ -87,7 +87,7 @@ func _build_ui() -> void:
 	options.add_child(wm_label)
 
 	watermark_edit = LineEdit.new()
-	watermark_edit.text = "동원공인중개사사무소"
+	watermark_edit.text = "워터마크 문구"
 	watermark_edit.custom_minimum_size = Vector2(220, 0)
 	watermark_edit.text_changed.connect(_on_watermark_option_changed)
 	options.add_child(watermark_edit)
